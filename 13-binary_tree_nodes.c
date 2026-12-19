@@ -2,9 +2,9 @@
 
 /**
  * binary_tree_nodes - Counts nodes with at least one child
- * @tree: Pointer to the root of the tree
+ * @tree: Pointer to the root of the binary tree
  *
- * Return: Number of non-leaf nodes
+ * Return: Number of nodes with at least one child
  */
 size_t binary_tree_nodes(const binary_tree_t *tree)
 {
